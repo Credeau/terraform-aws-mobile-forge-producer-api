@@ -277,6 +277,12 @@ variable "waf_rate_limit" {
   default     = 100
 }
 
+variable "enable_waf" {
+  type        = bool
+  description = "enable waf"
+  default     = true
+}
+
 # -----------------------------------------------
 # External Dependencies Variables
 # -----------------------------------------------
